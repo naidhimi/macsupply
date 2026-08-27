@@ -220,14 +220,6 @@ interface Machine {
 - Safari (latest)
 - Edge (latest)
 
-## 📝 Mock Data
-
-Aplikasi menggunakan static mock data untuk demonstrasi. Data meliputi:
-- 5 machines (Banbury Mixer, Extruder, Calendering, Curing Press)
-- 6-10 materials per machine
-- Variasi status (Critical, Low, Normal)
-- Realistic industrial material names (Natural Rubber, Synthetic Rubber, Carbon Black, dll)
-
 ## 🔐 Security & Best Practices
 
 - Type-safe dengan TypeScript strict mode
@@ -260,15 +252,3 @@ Untuk development:
 
 This project is private and proprietary.
 
-## 👥 Team
-
-- **Development**: MacSupply Team
-- **Design**: Based on Figma design specification
-
-## 📞 Support
-
-Untuk bantuan atau pertanyaan, hubungi tim development.
-
----
-
-**MacSupply** - Industrial IoT Dashboard for Smart Manufacturing
