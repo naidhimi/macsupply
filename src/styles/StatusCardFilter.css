@@ -1,0 +1,138 @@
+/* Status Card Filter Styling - Matching Machine Card Colors */
+
+.status-card-wrapper {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.status-card-wrapper:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.status-card-wrapper.active {
+  box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.15), 0 8px 20px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Total Machines - Blue */
+.status-card-wrapper:nth-child(1) {
+  background: linear-gradient(135deg, #1565C0 0%, #0D47A1 100%);
+}
+
+.status-card-wrapper:nth-child(1) .status-card {
+  background: transparent;
+  color: white;
+}
+
+.status-card-wrapper:nth-child(1) .status-count {
+  color: white;
+  font-weight: 800;
+}
+
+.status-card-wrapper:nth-child(1) .status-label {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.status-card-wrapper:nth-child(1):hover {
+  background: linear-gradient(135deg, #0D47A1 0%, #0B3D91 100%);
+}
+
+/* Available - Green */
+.status-card-wrapper:nth-child(2) {
+  background: linear-gradient(135deg, #27AE60 0%, #1E8449 100%);
+}
+
+.status-card-wrapper:nth-child(2) .status-card {
+  background: transparent;
+  color: white;
+}
+
+.status-card-wrapper:nth-child(2) .status-count {
+  color: white;
+  font-weight: 800;
+}
+
+.status-card-wrapper:nth-child(2) .status-label {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.status-card-wrapper:nth-child(2):hover {
+  background: linear-gradient(135deg, #1E8449 0%, #186A3B 100%);
+}
+
+/* Low Stock - Orange */
+.status-card-wrapper:nth-child(3) {
+  background: linear-gradient(135deg, #F39C12 0%, #D68910 100%);
+}
+
+.status-card-wrapper:nth-child(3) .status-card {
+  background: transparent;
+  color: white;
+}
+
+.status-card-wrapper:nth-child(3) .status-count {
+  color: white;
+  font-weight: 800;
+}
+
+.status-card-wrapper:nth-child(3) .status-label {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.status-card-wrapper:nth-child(3):hover {
+  background: linear-gradient(135deg, #D68910 0%, #BA4A00 100%);
+}
+
+/* Critical - Red */
+.status-card-wrapper:nth-child(4) {
+  background: linear-gradient(135deg, #E74C3C 0%, #C0392B 100%);
+}
+
+.status-card-wrapper:nth-child(4) .status-card {
+  background: transparent;
+  color: white;
+}
+
+.status-card-wrapper:nth-child(4) .status-count {
+  color: white;
+  font-weight: 800;
+}
+
+.status-card-wrapper:nth-child(4) .status-label {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.status-card-wrapper:nth-child(4):hover {
+  background: linear-gradient(135deg, #C0392B 0%, #A93226 100%);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .status-card-wrapper {
+    border-radius: 10px;
+  }
+
+  .status-card-wrapper:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .status-card-wrapper {
+    border-radius: 8px;
+  }
+
+  .status-card-wrapper:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+@media (max-width: 480px) {
+  .status-card-wrapper {
+    border-radius: 6px;
+  }
+}

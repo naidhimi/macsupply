@@ -1,0 +1,151 @@
+.machine-card {
+  padding-bottom: 24px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.machine-card-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.machine-code-badge {
+  min-width: 80px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 12px;
+  flex-shrink: 0;
+  text-align: center;
+  overflow: hidden;
+}
+
+.machine-code-badge span {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.machine-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+  min-width: 0;
+}
+
+.machine-name {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.machine-type {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.machine-status {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.status-badge {
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .machine-name {
+    font-size: 17px;
+  }
+
+  .status-badge {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .machine-card {
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    gap: 12px;
+  }
+
+  .machine-card-left {
+    gap: 12px;
+  }
+
+  .machine-code-badge {
+    min-width: 70px;
+    height: 48px;
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+  .machine-name {
+    font-size: 15px;
+  }
+
+  .machine-type {
+    font-size: 12px;
+  }
+
+  .status-badge {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .machine-card {
+    gap: 10px;
+  }
+
+  .machine-code-badge {
+    min-width: 65px;
+    height: 44px;
+    font-size: 11px;
+    padding: 4px 8px;
+  }
+
+  .machine-name {
+    font-size: 14px;
+  }
+
+  .machine-type {
+    font-size: 11px;
+  }
+
+  .status-badge {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+}

@@ -1,0 +1,450 @@
+/* Machine Card Component Styles */
+
+.machine-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  border: 2px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 1.25rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  min-height: 280px;
+  position: relative;
+}
+
+/* Dark mode */
+.theme-dark .machine-card {
+  background-color: var(--card-bg);
+  border-color: #334155;
+}
+
+/* Status-based border colors */
+.machine-card--critical {
+  border-color: #ef4444;
+}
+
+.machine-card--low-stock {
+  border-color: #f59e0b;
+}
+
+.machine-card--normal {
+  border-color: #10b981;
+}
+
+/* Hover effects */
+.machine-card:hover {
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.machine-card:focus {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Header: Machine Code + Group Code + Status */
+.machine-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.machine-card__identifier {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.machine-card__code {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+.theme-dark .machine-card__code {
+  color: #f1f5f9;
+}
+
+.machine-card__group-code {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 0.25px;
+}
+
+/* Status Badge */
+.machine-card__status-badge {
+  padding: 0.375rem 0.75rem;
+  border-radius: 0.375rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.badge--critical {
+  background-color: #ef4444;
+}
+
+.badge--low-stock {
+  background-color: #f59e0b;
+}
+
+.badge--normal {
+  background-color: #10b981;
+}
+
+/* Main Content Area */
+.machine-card__content {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Minimum Stock Section (Large & Prominent) */
+.machine-card__minimum-section {
+  background: linear-gradient(135deg, #f0f9ff 0%, #f3f4f6 100%);
+  padding: 1rem;
+  border-radius: 0.375rem;
+  text-align: center;
+  border-left: 4px solid #2563eb;
+}
+
+.theme-dark .machine-card__minimum-section {
+  background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  border-left-color: #3b82f6;
+}
+
+.machine-card__minimum-value {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: #111827;
+  line-height: 1;
+  margin-bottom: 0.25rem;
+}
+
+.theme-dark .machine-card__minimum-value {
+  color: #f1f5f9;
+}
+
+.machine-card__minimum-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.theme-dark .machine-card__minimum-label {
+  color: #cbd5e1;
+}
+
+/* Details Section: SKU & Priority */
+.machine-card__details {
+  display: flex;
+  flex-direction: column;
+  padding: 0.75rem;
+  background-color: #f9fafb;
+  border-radius: 0.375rem;
+  gap: 0.75rem;
+}
+
+.theme-dark .machine-card__details {
+  background-color: #0f172a;
+}
+
+.machine-card__sku {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  flex-grow: 1;
+}
+
+.detail-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+}
+
+.theme-dark .detail-label {
+  color: #9ca3af;
+}
+
+.detail-value {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #1f2937;
+  font-family: "Courier New", monospace;
+}
+
+/* Dark mode */
+.theme-dark .detail-value {
+  color: #cbd5e1;
+}
+
+/* Minimum Stock Percentage Display */
+.machine-card__min-stock {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.machine-card__min-stock-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+}
+
+.theme-dark .machine-card__min-stock-label {
+  color: #9ca3af;
+}
+
+.machine-card__min-stock-value {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.theme-dark .machine-card__min-stock-value {
+  color: #f1f5f9;
+}
+
+/* Stock Level Bar */
+.machine-card__stock-bar-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.machine-card__stock-bar {
+  position: relative;
+  height: 20px;
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  padding: 0 0.25rem;
+}
+
+.theme-dark .machine-card__stock-bar {
+  background-color: #0f172a;
+  border: 1px solid #334155;
+}
+
+.machine-card__stock-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Stock bar fill colors based on status */
+.machine-card__stock-bar--critical .machine-card__stock-bar-fill {
+  background-color: #ef4444;
+}
+
+.machine-card__stock-bar--low-stock .machine-card__stock-bar-fill {
+  background-color: #f59e0b;
+}
+
+.machine-card__stock-bar--normal .machine-card__stock-bar-fill {
+  background-color: #10b981;
+}
+
+.machine-card__stock-bar-label {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #1f2937;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.theme-dark .machine-card__stock-bar-label {
+  color: #f1f5f9;
+}
+
+/* Priority Badge */
+.machine-card__priority {
+  padding: 0.375rem 0.65rem;
+  border-radius: 0.3rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.badge--priority-priority {
+  background-color: #fecaca;
+  color: #b91c1c;
+}
+
+.badge--priority-bo {
+  background-color: #fed7aa;
+  color: #b45309;
+}
+
+.badge--priority-regular {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+/* Footer: Click Hint */
+.machine-card__footer {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.theme-dark .machine-card__footer {
+  border-top-color: #334155;
+}
+
+.machine-card__click-hint {
+  font-size: 0.7rem;
+  color: #9ca3af;
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.theme-dark .machine-card__click-hint {
+  color: #6b7280;
+}
+
+.machine-card:hover .machine-card__click-hint {
+  opacity: 1;
+}
+
+/* Tablet breakpoint (768px - 1023px) */
+@media (max-width: 1023px) {
+  .machine-card {
+    padding: 1rem;
+    min-height: 260px;
+  }
+
+  .machine-card__code {
+    font-size: 1.25rem;
+  }
+
+  .machine-card__minimum-value {
+    font-size: 2rem;
+  }
+
+  .machine-card__minimum-section {
+    padding: 0.875rem;
+  }
+
+  .machine-card__details {
+    padding: 0.625rem;
+    gap: 0.5rem;
+  }
+}
+
+/* Mobile breakpoint (<768px) */
+@media (max-width: 767px) {
+  .machine-card {
+    padding: 0.875rem;
+    min-height: 240px;
+  }
+
+  .machine-card__header {
+    margin-bottom: 0.75rem;
+  }
+
+  .machine-card__code {
+    font-size: 1.125rem;
+  }
+
+  .machine-card__group-code {
+    font-size: 0.8125rem;
+  }
+
+  .machine-card__status-badge {
+    font-size: 0.7rem;
+    padding: 0.3rem 0.625rem;
+  }
+
+  .machine-card__minimum-value {
+    font-size: 1.75rem;
+  }
+
+  .machine-card__minimum-label {
+    font-size: 0.7rem;
+  }
+
+  .machine-card__content {
+    gap: 1rem;
+  }
+
+  .machine-card__minimum-section {
+    padding: 0.75rem;
+  }
+
+  .machine-card__details {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.5rem;
+    gap: 0.5rem;
+  }
+
+  .machine-card__sku {
+    gap: 0.2rem;
+  }
+
+  .machine-card__min-stock {
+    gap: 0.2rem;
+  }
+
+  .machine-card__stock-bar {
+    height: 18px;
+  }
+
+  .machine-card__stock-bar-label {
+    font-size: 0.6rem;
+  }
+
+  .detail-label {
+    font-size: 0.7rem;
+  }
+
+  .detail-value {
+    font-size: 0.8125rem;
+  }
+
+  .machine-card__min-stock-label {
+    font-size: 0.7rem;
+  }
+
+  .machine-card__min-stock-value {
+    font-size: 0.8125rem;
+  }
+
+  .machine-card__priority {
+    padding: 0.3rem 0.55rem;
+    font-size: 0.65rem;
+    text-align: center;
+  }
+
+  .machine-card__click-hint {
+    font-size: 0.65rem;
+  }
+}

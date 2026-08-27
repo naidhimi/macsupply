@@ -1,0 +1,389 @@
+/* Machine Material Card - Main Container */
+.machine-material-card {
+  background: var(--card-bg);
+  border-radius: 24px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border-color);
+}
+
+/* Machine Header Section */
+.machine-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.machine-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.machine-code-badge {
+  display: none;
+}
+
+.machine-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.machine-name {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.machine-details {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.detail-separator {
+  margin: 0 8px;
+}
+
+.machine-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #ecfdf5;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.status-dot-badge {
+  font-size: 12px;
+}
+
+/* Stock Summary Section */
+.stock-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.stock-stat {
+  border: 2px solid;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  backdrop-filter: blur(10px);
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.6) 0%, rgba(255, 255, 255, 0.3) 100%);
+}
+
+.stock-stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.stock-stat-label {
+  font-size: 13px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Materials Container - Two Columns */
+.materials-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* Materials Section */
+.materials-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.materials-header {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.materials-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.materials-subtitle {
+  margin: 0;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.materials-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Material Row */
+.material-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.material-row-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+}
+
+.material-dot {
+  font-size: 12px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.material-name {
+  font-size: 14px;
+  color: var(--text-primary);
+  font-weight: 500;
+  margin: 0;
+}
+
+.material-row-right {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-end;
+  flex-shrink: 0;
+}
+
+.material-quantity {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+/* Progress Bar */
+.progress-bar-container {
+  width: 120px;
+  height: 6px;
+  background: var(--border-color);
+  border-radius: 3px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.progress-bar-container.status-critical {
+  background: #fee2e2;
+}
+
+.progress-bar-container.status-lowstock {
+  background: #fef3c7;
+}
+
+.progress-bar-container.status-available {
+  background: #d1fae5;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s ease;
+}
+
+/* Tablet Responsive */
+@media (max-width: 1024px) {
+  .machine-material-card {
+    padding: 24px;
+  }
+
+  .machine-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+  }
+
+  .machine-status-badge {
+    align-self: flex-start;
+  }
+
+  .stock-summary {
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .stock-stat {
+    padding: 16px;
+  }
+
+  .stock-stat-value {
+    font-size: 28px;
+  }
+
+  .materials-container {
+    gap: 32px;
+  }
+
+  .progress-bar-container {
+    width: 100px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .machine-material-card {
+    padding: 20px;
+    border-radius: 20px;
+  }
+
+  .machine-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+  }
+
+  .machine-code-badge {
+    width: 48px;
+    height: 48px;
+    font-size: 16px;
+  }
+
+  .machine-name {
+    font-size: 16px;
+  }
+
+  .machine-details {
+    font-size: 12px;
+  }
+
+  .machine-status-badge {
+    align-self: flex-start;
+  }
+
+  .stock-summary {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .stock-stat {
+    padding: 12px 10px;
+  }
+
+  .stock-stat-value {
+    font-size: 24px;
+  }
+
+  .stock-stat-label {
+    font-size: 11px;
+  }
+
+  .materials-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .material-row {
+    gap: 8px;
+  }
+
+  .materials-title {
+    font-size: 13px;
+  }
+
+  .materials-subtitle {
+    font-size: 11px;
+  }
+
+  .material-name {
+    font-size: 13px;
+  }
+
+  .material-quantity {
+    font-size: 13px;
+  }
+
+  .progress-bar-container {
+    width: 80px;
+  }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+  .machine-material-card {
+    padding: 16px;
+  }
+
+  .machine-header-left {
+    gap: 12px;
+  }
+
+  .machine-code-badge {
+    width: 44px;
+    height: 44px;
+    font-size: 14px;
+  }
+
+  .machine-name {
+    font-size: 15px;
+  }
+
+  .machine-status-badge {
+    font-size: 12px;
+    padding: 6px 12px;
+  }
+
+  .stock-summary {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .stock-stat {
+    padding: 10px 8px;
+  }
+
+  .stock-stat-value {
+    font-size: 20px;
+  }
+
+  .stock-stat-label {
+    font-size: 10px;
+  }
+
+  .material-row-right {
+    gap: 6px;
+  }
+
+  .progress-bar-container {
+    width: 60px;
+  }
+}

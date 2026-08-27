@@ -1,0 +1,14 @@
+.status-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .status-summary {
+    gap: 12px;
+  }
+}

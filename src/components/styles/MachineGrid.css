@@ -1,0 +1,36 @@
+/* Machine Grid Component Styles */
+
+.machine-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+  padding: 1.5rem;
+}
+
+/* Desktop breakpoint (≥1024px) */
+@media (min-width: 1024px) {
+  .machine-grid {
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1.75rem;
+    padding: 2rem;
+  }
+}
+
+/* Tablet breakpoint (768px - 1023px) */
+@media (max-width: 1023px) {
+  .machine-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    padding: 1.25rem;
+  }
+}
+
+/* Mobile breakpoint (<768px) */
+@media (max-width: 767px) {
+  .machine-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+}

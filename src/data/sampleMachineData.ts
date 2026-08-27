@@ -1,0 +1,62 @@
+import type { MachineMaterialCardProps } from "../types/machine-material";
+
+export const sampleMachineData: MachineMaterialCardProps = {
+  machineCode: "M1",
+  machineName: "Banbury Mixer 01",
+  department: "Mixing",
+  location: "Factory TBR",
+  status: "running",
+  criticalCount: 0,
+  lowStockCount: 2,
+  normalCount: 4,
+  materials: [
+    {
+      id: "1",
+      name: "Natural Rubber",
+      buildingCurrent: 2550,
+      buildingMax: 3000,
+      storageQuantity: 2850,
+      status: "normal",
+    },
+    {
+      id: "2",
+      name: "Synthetic Rubber",
+      buildingCurrent: 930,
+      buildingMax: 1500,
+      storageQuantity: 1410,
+      status: "low",
+    },
+    {
+      id: "3",
+      name: "Carbon Black",
+      buildingCurrent: 272,
+      buildingMax: 800,
+      storageQuantity: 448,
+      status: "low",
+    },
+    {
+      id: "4",
+      name: "Sulfur",
+      buildingCurrent: 96,
+      buildingMax: 200,
+      storageQuantity: 150,
+      status: "low",
+    },
+    {
+      id: "5",
+      name: "Zinc Oxide",
+      buildingCurrent: 273,
+      buildingMax: 300,
+      storageQuantity: 285,
+      status: "normal",
+    },
+    {
+      id: "6",
+      name: "Stearic Acid",
+      buildingCurrent: 110,
+      buildingMax: 150,
+      storageQuantity: 143,
+      status: "normal",
+    },
+  ],
+};

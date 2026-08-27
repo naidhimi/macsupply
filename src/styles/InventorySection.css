@@ -1,0 +1,66 @@
+.inventory-section {
+  display: flex;
+  flex-direction: column;
+}
+
+.inventory-header {
+  margin-bottom: 20px;
+}
+
+.inventory-title {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 4px 0;
+  letter-spacing: 0.3px;
+}
+
+.inventory-subtitle {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.inventory-materials {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+  .inventory-header {
+    margin-bottom: 14px;
+  }
+
+  .inventory-title {
+    font-size: 12px;
+  }
+
+  .inventory-subtitle {
+    font-size: 11px;
+  }
+
+  .inventory-materials {
+    gap: 12px;
+  }
+}
+
+/* Very Small Mobile */
+@media (max-width: 480px) {
+  .inventory-header {
+    margin-bottom: 12px;
+  }
+
+  .inventory-title {
+    font-size: 11px;
+  }
+
+  .inventory-subtitle {
+    font-size: 10px;
+  }
+
+  .inventory-materials {
+    gap: 10px;
+  }
+}
